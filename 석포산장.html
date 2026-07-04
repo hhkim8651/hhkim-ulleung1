@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>석포산장 - 울릉도 트레킹 베이스캠프</title>
+    <style>
+        :root {
+            --primary-color: #2e7d32;
+            --secondary-color: #1565c0;
+            --text-color: #333333;
+            --bg-color: #f8f9fa;
+            --white: #ffffff;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+        .container {
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: var(--white);
+            border-bottom: 1px solid #eeeeee;
+        }
+        .badge {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            color: #111111;
+        }
+        .tagline {
+            font-size: 18px;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        .description {
+            font-size: 16px;
+            color: #666666;
+            margin-bottom: 25px;
+        }
+        .main-image {
+            width: 100%;
+            max-height: 500px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            display: block;
+        }
+        .image-placeholder {
+            width: 100%;
+            height: 200px;
+            background-color: #e0e0e0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555555;
+            font-weight: bold;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            text-align: center;
+            padding: 20px;
+        }
+        .btn-group {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: var(--primary-color);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 16px;
+            text-align: center;
+            min-width: 140px;
+        }
+        .btn-blue {
+            background-color: var(--secondary-color);
+        }
+        section {
+            background-color: var(--white);
+            padding: 30px 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        h2 {
+            font-size: 22px;
+            color: #111111;
+            margin-bottom: 20px;
+            border-left: 4px solid var(--primary-color);
+            padding-left: 10px;
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+        @media (min-width: 600px) {
+            .cards {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        .card {
+            background-color: var(--bg-color);
+            padding: 20px;
+            border-radius: 6px;
+            border-top: 3px solid var(--primary-color);
+        }
+        .card h3 {
+            font-size: 16px;
+            margin-bottom: 10px;
+            color: #222222;
+        }
+        .card p {
+            font-size: 14px;
+            color: #555555;
+        }
+        .info-list {
+            list-style: none;
+        }
+        .info-list li {
+            margin-bottom: 12px;
+            font-size: 15px;
+        }
+        .info-list strong {
+            display: inline-block;
+            width: 100px;
+            color: #222222;
+        }
+        .highlight-box {
+            background-color: #fff3e0;
+            border: 1px solid #ffe0b2;
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+        .english-text {
+            font-style: italic;
+            color: #444444;
+            margin-bottom: 15px;
+        }
+        .english-text p {
+            margin-bottom: 8px;
+        }
+        .faq-item {
+            margin-bottom: 20px;
+            border-bottom: 1px solid #eeeeee;
+            padding-bottom: 15px;
+        }
+        .faq-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        .faq-q {
+            font-weight: bold;
+            font-size: 15px;
+            color: #111111;
+            margin-bottom: 5px;
+            display: flex;
+            align-items: flex-start;
+        }
+        .faq-q span {
+            color: var(--primary-color);
+            margin-right: 5px;
+        }
+        .faq-a {
+            font-size: 14px;
+            color: #555555;
+            padding-left: 20px;
+        }
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: #777777;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <span class="badge">민박</span>
+            <h1>석포산장</h1>
+            <p class="tagline">걷고, 쉬고, 힐링하는 울릉도 최고의 트레킹 베이스캠프</p>
+            <p class="description">내수전 옛길의 끝자락에서 만나는 호젓하고 아늑한 쉼터</p>
+            
+            <img src="20260704_141521.jpg" alt="석포산장에서 바라본 동해 바다 일출 전경" class="main-image">
+
+            <div class="btn-group">
+                <a href="tel:010-2506-1773" class="btn">전화 문의하기</a>
+                <a href="#location" class="btn btn-blue">위치 보기</a>
+            </div>
+        </header>
+
+        <section>
+            <h2>숙소 안내</h2>
+            <p style="margin-bottom: 15px; font-size: 15px;">울릉도의 청정 바다와 수평선 너머 펼쳐지는 환상적인 일출이 매일 아침 여행자를 반겨줍니다.</p>
+            <div class="cards">
+                <div class="card">
+                    <h3>위치</h3>
+                    <p>울릉군 북면 석포길 681-70 (내수전 둘레길 인근)</p>
+                </div>
+                <div class="card">
+                    <h3>서비스</h3>
+                    <p>편안하고 쾌적한 객실 이용 및 주변 숲길 트레킹</p>
+                </div>
+                <div class="card">
+                    <h3>추천 대상</h3>
+                    <p>자연 속 휴식과 조용한 도보 여행을 원하는 분</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>방문 안내</h2>
+            <ul class="info-list">
+                <li><strong>위치 주소</strong> 울릉군 북면 석포길 681-70</li>
+                <li><strong>이용 요금</strong> 확인 필요 (시즌 및 객실별 변동)</li>
+                <li><strong>이용 시간</strong> 확인 필요 (입실/퇴실 시간)</li>
+                <li><strong>예약 방법</strong> 전화 문의 및 확인 필요</li>
+                <li><strong>결제 안내</strong> 확인 필요</li>
+                <li><strong>필수 준비물</strong> 편한 운동화 또는 트레킹화, 마실 물(생수), 개인 신분증</li>
+            </ul>
+            <div class="highlight-box">
+                <strong>💡 이용 안내 사항</strong><br>
+                숙박 비용, 예약 현황, 이용 시간 및 울릉도행 배편 정보는 기상 상황이나 시즌에 따라 변동될 수 있습니다. 방문하시기 전에 사전에 꼭 확인이 필요합니다.
+            </div>
+        </section>
+
+        <section>
+            <h2>English Information</h2>
+            <div class="english-text">
+                <p>• Sukpo Sanjang: Perfect Relaxation in the Heart of Ulleungdo’s Primeval Forest</p>
+                <p>• Where the Deep Blue Sea Meets the Naesujeon Dulle-gil Trail</p>
+                <p>• The Ultimate Trekking Basecamp on Ulleungdo Island—Walk, Rest, and Heal</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>자주 묻는 질문 (FAQ)</h2>
+            
+            <div class="faq-item">
+                <div class="faq-q"><span>Q.</span> 객실에서 바다나 일출을 바로 볼 수 있나요?</div>
+                <div class="faq-a">네, 가능합니다. 석포산장은 바다 전망이 탁 트인 곳에 위치해 있어서 쾌적한 객실 안이나 앞마당에서 동해바다 위로 떠오르는 멋진 일출을 감상하실 수 있습니다.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-q"><span>Q.</span> 숙소 근처에서 트레킹을 하기에 좋은가요?</div>
+                <div class="faq-a">아주 좋습니다. 울릉도의 대표적인 원시림 코스인 '내수전 둘레길' 바로 길목에 위치하고 있어서, 숙소를 나서면 곧바로 푸른 숲길 트레킹을 시작하실 수 있습니다.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-q"><span>Q.</span> 울릉도로 가는 배편은 미리 예약해야 하나요?</div>
+                <div class="faq-a">미리 예약하셔야 합니다. 여객선은 주말이나 연휴에 일찍 매진될 수 있으며 날씨에 따라 운항 여부가 달라지므로, 여행 일정이 정해지면 배편을 가장 먼저 예약하시고 출항 여부를 확인 필요합니다.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-q"><span>Q.</span> 섬 안에서 이동할 때 렌터카 운전은 어떤가요?</div>
+                <div class="faq-a">울릉도는 화산섬 특성상 급경사와 급커브가 많아 초보 운전자에게는 추천하지 않습니다. 운전이 부담스러우시면 공영버스나 관광택시 이용을 추천합니다.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-q"><span>Q.</span> 배 탈 때 신분증이 꼭 필요한가요?</div>
+                <div class="faq-a">네, 신분증이 없으면 선박 탑승이 절대 불가능합니다. 성인은 주민등록증이나 운전면허증, 미성년 자녀는 등본이나 여권 등을 반드시 지참하셔야 합니다.</div>
+            </div>
+        </section>
+
+        <section id="location">
+            <h2>문의 및 위치</h2>
+            <ul class="info-list" style="margin-bottom: 20px;">
+                <li><strong>전화번호</strong> 010-2506-1773</li>
+                <li><strong>지번주소</strong> 경상북도 울릉군 북면 석포리</li>
+            </ul>
+            
+            <div class="image-placeholder" style="height: 200px; margin-bottom: 20px;">
+                [지도 영역 - 내 사진 또는 지도 링크로 교체]<br>
+                (울릉군 북면 석포길 681-70 위치 지도)
+            </div>
+
+            <div class="btn-group">
+                <a href="tel:010-2506-1773" class="btn">전화로 예약 문의</a>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 석포산장. All Rights Reserved.</p>
+            <p style="margin-top: 5px; font-size: 11px;">본 페이지의 정보(가격, 시간 등)는 변동될 수 있으므로 방문 전 확인이 필요합니다.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
